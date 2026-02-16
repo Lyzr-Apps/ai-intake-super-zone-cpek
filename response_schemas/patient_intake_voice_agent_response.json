@@ -1,0 +1,8 @@
+{
+  "agent_name": "Patient Intake Voice Agent",
+  "agent_id": "6993427565a6fa76cd6171d6",
+  "description": "Conducts inbound voice calls for patient intake. Greets callers, collects demographics, asks symptom-based triage questions from the knowledge base, gathers relevant medical history, and produces a structured intake summary. Uses empathetic, clear conversational tone appropriate for healthcare.",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}

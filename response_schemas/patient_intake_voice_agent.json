@@ -1,0 +1,24 @@
+{
+  "agent_name": "Patient Intake Voice Agent",
+  "agent_id": "6993427565a6fa76cd6171d6",
+  "agent_type": "voice",
+  "accessor": "voice",
+  "has_module_outputs": false,
+  "voice_config": true,
+  "has_knowledge_base": true,
+  "rag_id": "69934260869797813b0971b0",
+  "response_schema": {
+    "patient_name": "string",
+    "date_of_birth": "string",
+    "contact_number": "string",
+    "insurance_info": "string",
+    "chief_complaint": "string",
+    "symptom_details": "array of {symptom, duration, severity, onset}",
+    "associated_symptoms": "string",
+    "current_medications": "string",
+    "allergies": "string",
+    "medical_history": "string",
+    "clinical_flags": "string",
+    "summary": "string"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "agents": [
+    {
+      "name": "Patient Intake Voice Agent",
+      "agent_id": "6993427565a6fa76cd6171d6",
+      "agent_type": "voice",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "voice_config": {
+        "initiator": "human",
+        "message": "",
+        "language": "English",
+        "voice": "sage"
+      },
+      "has_knowledge_base": true,
+      "rag_id": "69934260869797813b0971b0",
+      "rag_name": "symptomquestionsknowledgebase7rwm",
+      "file_output": false,
+      "image_output_config": null
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "name": "Symptom Questions Knowledge Base",
+      "rag_id": "69934260869797813b0971b0",
+      "rag_name": "symptomquestionsknowledgebase7rwm",
+      "description": "Medical symptom-based triage question sets for patient intake. Contains structured follow-up questions organized by symptom category including duration, severity, onset, associated symptoms, and medication inquiries."
+    }
+  ],
+  "schedules": []
+}
